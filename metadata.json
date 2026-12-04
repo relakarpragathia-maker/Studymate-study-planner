@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate – Student Study Planner",
+  "description": "Manage college subjects, assignments, study schedules, and deadlines in one calm, organized workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
